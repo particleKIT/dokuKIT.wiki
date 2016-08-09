@@ -35,6 +35,11 @@ If the site doesnt exist and if you have write access in the namespace, there wi
 
 To create a namespace with an startpage use ''/namespace/start''. Dokuwiki will redirect to that site if someone joins the namespace via the navigation.
 
+## Rename/Move/Delete Article/Namespace
+If the Move Plugin is installed, this can be done very easy. For more complex stuff, you can also move the files via shell commands.
+For deleting a page simply remove all the content in the editor and click save. To rename an entry click on the ''ADMIN'' button from the page you want to rename/move. In the ''further plugins'' section click on the ''rename/move namespace'' link and proceed.
+
+
 ## Editors
 
 You should always make use of the preview button. Before saving give a small summary that other people know what is done for 
