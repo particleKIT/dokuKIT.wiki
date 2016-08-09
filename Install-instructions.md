@@ -9,7 +9,7 @@ and enable it from the admin panel->Configuration.
  
 After enabling it, there are new config fields on the configuration site. You can also style the template (institute logo...).
 
-=== Common Plugins ===
+## Common Plugins 
 List of recommended Plugins. They all can be installed from the Admin panel.
   * [[Definition List|http://www.dokuwiki.org/plugin:definitionlist]]
   * [[hidden|http://www.dokuwiki.org/plugin:hidden]] add spoiler function
