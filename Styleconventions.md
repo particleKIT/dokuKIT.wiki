@@ -10,7 +10,7 @@ Combined with the ''useheading'' option and the dynamic sidebar this heading wil
 
 ## Tables
 
-To get a table that looks like the official KIT way, the first row has to be a single cell with title attribute (title text within two ''^''). 
+To get a table that looks like the official KIT way, the first row has to be a single cell with title attribute (title text within two `^`). 
 Minimal example:
 ```
 ^           Table with alignment                  ^^^
@@ -47,7 +47,7 @@ Since dokuwiki dont provides a good calendar plugin, it is best to use a externa
   
 To embed the calendar (or also other external applications) inlineframes can be used, therefore HTML has to be allowed in the admin panel. Get the right calendar config (it has at least to be public) and the embed code like described in [[this|https://support.google.com/calendar/answer/41207]] article.  
 
-Afterwards you have to put the code into ''<HTML></HTML>'' tags, that dokuwiki knows to interpret it as html:
+Afterwards you have to put the code into ``<HTML></HTML>`` tags, that dokuwiki knows to interpret it as html:
   
 ```
 <HTML>
@@ -83,7 +83,6 @@ bvesides the image \\
 </HTML>
 ```  
 
-If your div style attributes getting too large and frequently used ask an admin to adopt it in the style.css.
 ### Page Templates
 *General informations can be found [[here|https://www.dokuwiki.org/namespace_templates]].*
 
