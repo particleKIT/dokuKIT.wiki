@@ -7,7 +7,7 @@ Dokukit works very well with the "niceurls" options from Dokuwiki. To use this f
 AllowOverride all
 </Directory>
 ```
-Then rename the ``.htaccesss.dist`` from the dokuwiki root dir into ``.htaccess`` and uncomment all rewrite rules there. Afterwards, go to  _Admin Interface__:arrow_forward: _Configuration Settings_ :arrow_forward: _Section: Advanced_ and set "niceurls" to ".htaccess" as well as the "usesplash" option.
+Then rename the ``.htaccesss.dist`` from the dokuwiki root dir into ``.htaccess`` and uncomment all rewrite rules there. Afterwards, go to  _Admin Interface_ :arrow_forward: _Configuration Settings_ :arrow_forward: _Section: Advanced_ and set "niceurls" to ".htaccess" as well as the "usesplash" option.
 
 
 ## Installation throug Admin Interface
