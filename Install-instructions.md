@@ -10,7 +10,7 @@ AllowOverride all
 Then rename the ``.htaccesss.dist`` from the dokuwiki root dir into ``.htaccess`` and uncomment all rewrite rules there. Afterwards, go to  _Admin Interface_ :arrow_forward: _Configuration Settings_ :arrow_forward: _Section: Advanced_ and set "niceurls" to ".htaccess" as well as the "usesplash" option.
 
 
-## Installation throug Admin Interface
+## Installation through Admin Interface
   * Login as Admin,
   * got to _Extension Manager_ :arrow_forward: _Search and Install_,
   * Search for "dokukit",
