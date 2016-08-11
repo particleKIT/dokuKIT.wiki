@@ -16,7 +16,7 @@ Then rename the ``.htaccesss.dist`` from the dokuwiki root dir into ``.htaccess`
   * Search for "dokukit",
   * klick "Install",
   * go to _Admin Interface_ :arrow_forward: _Configuration Settings_,
-  * choose template "dokukit", scrool down and klick "Save".
+  * choose template "dokukit", scroll down and klick "Save".
 
 ## Manual Installation
 Install it on your webserver webserver:
