@@ -6,6 +6,6 @@ These articles are about common practises with the dokukit template, to follow a
 
   * if you are new to dokuwiki start with   
      **[Informations about dokuwiki](https://github.com/particleKIT/dokuKIT/wiki/Informations-about-dokuwiki)**
-  * dokukit integrates with many dokuwiki plugins. After/while installing have a look at  
+  * dokukit integrates with many dokuwiki pluginsand requires some additional configurations. After/while installing have a look at  
      **[Install instructions](https://github.com/particleKIT/dokuKIT/wiki/Install-instructions)**
   * advanced topics are found in the navigation bar
